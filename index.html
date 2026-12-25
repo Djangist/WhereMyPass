@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Политика конфиденциальности — Где мой пароль? (WhereMyPass) · Privacy Policy</title>
+  <meta name="description" content="Политика конфиденциальности Android-приложения «Где мой пароль?» (WhereMyPass): какие данные хранятся на устройстве, что и когда отправляется в сеть. Privacy policy for the WhereMyPass Android app.">
+  <link rel="canonical" href="https://djangist.github.io/WhereMyPass/">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1c2128;
+      --muted: #57606a;
+      --line: #d8dee4;
+      --box: #f6f8fa;
+      --accent: #0b57d0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --fg: #e6edf3;
+        --muted: #9198a1;
+        --line: #30363d;
+        --box: #161b22;
+        --accent: #79b8ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    .top {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+    .bar {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: .65rem 1.25rem;
+      display: flex;
+      align-items: baseline;
+      gap: 1rem;
+    }
+    .bar strong { margin-right: auto; font-weight: 650; }
+    .bar a { font-weight: 600; text-decoration: none; white-space: nowrap; }
+    main { max-width: 820px; margin: 0 auto; padding: 0 1.25rem 3rem; }
+    article { padding-top: 1.6rem; }
+    [id] { scroll-margin-top: 3.8rem; }
+    h1 { font-size: 1.8rem; line-height: 1.25; letter-spacing: -.01em; margin: .3rem 0 .35rem; }
+    h2 { font-size: 1.22rem; line-height: 1.35; margin: 2.4rem 0 .6rem; }
+    h3 { font-size: 1.03rem; margin: 1.7rem 0 .45rem; }
+    p { margin: 0 0 .8rem; }
+    ul { margin: 0 0 .9rem; padding-left: 1.35rem; }
+    li { margin: .3rem 0; }
+    .meta { color: var(--muted); margin-bottom: 1.3rem; }
+    .summary {
+      background: var(--box);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1rem 1.25rem 1.1rem;
+      margin: 0 0 1.6rem;
+    }
+    .summary p { margin: 0 0 .3rem; font-weight: 650; }
+    .summary ul { margin-bottom: 0; }
+    .summary li { margin: .42rem 0; }
+    .tbl { overflow-x: auto; margin: .4rem 0 1rem; }
+    table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: .55rem 1.1rem .55rem 0;
+      border-bottom: 1px solid var(--line);
+    }
+    th { font-weight: 650; }
+    td:first-child { width: 34%; font-weight: 600; }
+    code {
+      font: .92em/1.4 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--box);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      padding: .05em .35em;
+      overflow-wrap: anywhere;
+    }
+    a { color: var(--accent); overflow-wrap: anywhere; }
+    .divider { border: 0; border-top: 1px solid var(--line); margin: 2rem 0 0; }
+    footer {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 1.1rem 1.25rem 2.5rem;
+      color: var(--muted);
+      font-size: .88rem;
+      border-top: 1px solid var(--line);
+    }
+    @media (max-width: 520px) {
+      h1 { font-size: 1.5rem; }
+      .tbl thead { display: none; }
+      .tbl tr {
+        display: block;
+        padding: .6rem 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .tbl tr:last-child { border-bottom: 0; }
+      .tbl td { display: block; border: 0; padding: 0; }
+      .tbl td:first-child { width: auto; }
+      .tbl td + td { margin-top: .1rem; font-weight: 400; }
+    }
+    @media print {
+      .top { position: static; }
+      .divider { page-break-before: always; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <nav class="bar" aria-label="Language">
+      <strong>WhereMyPass</strong>
+      <a href="#ru" hreflang="ru" lang="en">Русский</a>
+      <a href="#en" hreflang="en" lang="en">English</a>
+    </nav>
+  </header>
+
+  <main>
+    <article id="ru" lang="ru">
+      <h1>Политика конфиденциальности</h1>
+      <p class="meta">Приложение «Где мой пароль?» (WhereMyPass) для Android · Дата вступления в силу: 25 декабря 2026 г.</p>
+
+      <div class="summary" role="note">
+        <p>Коротко</p>
+        <ul>
+          <li>«Где мой пароль?» — менеджер паролей. Записи, PIN-код и настройки хранятся только на вашем устройстве в зашифрованном виде. У Приложения нет серверов, регистрации и облачной синхронизации.</li>
+          <li>Разработчик не получает доступ к вашим паролям, логинам и заметкам.</li>
+          <li>Без вашего участия с устройства уходят только технические данные двух видов: первые 5 символов хеша пароля — и только если вы сами включили проверку по базе утечек, — и отчёты о сбоях и зависаниях.</li>
+          <li>В Приложении нет рекламы, трекеров и аналитики поведения. Мы не продаём данные и не передаём третьим лицам содержимое вашего хранилища.</li>
+        </ul>
+      </div>
+
+      <section id="ru-general">
+        <h2>1. Общие положения</h2>
+        <p>Эта Политика описывает, какие данные обрабатывает Android-приложение «Где мой пароль?» (в англоязычном интерфейсе — Where’s My Password?, идентификатор пакета <code>ru.alexpokhilko.wheremypass</code>; далее — «Приложение») и как это происходит.</p>
+        <p>Разработчик и издатель Приложения — Aleksandr Pokhilko (далее — «мы»). Вопросы о конфиденциальности и запросы по данным направляйте на <a href="mailto:alexfromakb@gmail.com">alexfromakb@gmail.com</a>.</p>
+      </section>
+
+      <section id="ru-local">
+        <h2>2. Данные, которые хранятся на устройстве</h2>
+        <p>Всё перечисленное находится в закрытой папке Приложения, зашифровано по алгоритму AES-256-GCM и доступно только после разблокировки PIN-кодом или биометрией:</p>
+        <ul>
+          <li><strong>Записи:</strong> название сервиса, логин, пароль, адреса сайтов, категория, теги, заметки, отметка «избранное», даты создания и изменения, срок действия пароля.</li>
+          <li><strong>История паролей</strong> (до 20 предыдущих значений на запись) и назначенные вами правила смены паролей.</li>
+          <li><strong>Связи записей с приложениями и сайтами</strong> для автозаполнения (имя пакета приложения или домен сайта).</li>
+          <li><strong>Удалённые записи</strong> — в корзине до 30 дней.</li>
+          <li><strong>Настройки:</strong> тема, параметры генератора паролей, интервалы напоминаний, включённые проверки.</li>
+          <li><strong>Криптографические данные:</strong> проверочное значение PIN-кода (сам PIN-код не хранится) и ключи в Android Keystore. Биометрические данные (отпечатки, лицо) обрабатывает только операционная система — Приложение их не получает и не хранит.</li>
+        </ul>
+        <p>Эти данные остаются на устройстве:</p>
+        <ul>
+          <li>облачные резервные копии Android и перенос на новое устройство для данных Приложения отключены;</li>
+          <li>при удалении Приложения все эти данные удаляются вместе с ним;</li>
+          <li>доступ ограничен: хранилище блокируется через 15 секунд после сворачивания, ввод PIN-кода защищён от перебора, снимки и запись экрана запрещены;</li>
+          <li>скопированный пароль удаляется из буфера обмена через 30 секунд, если он ещё не заменён (на Android 13 и новее копия также помечается как конфиденциальная и не отображается в системном превью).</li>
+        </ul>
+      </section>
+
+      <section id="ru-network">
+        <h2>3. Данные, которые покидают устройство</h2>
+        <p>Собственных серверов у Приложения нет. Сеть используется только в перечисленных ниже случаях.</p>
+
+        <h3>3.1. Проверка паролей по базе утечек — только с вашего согласия</h3>
+        <p><strong>Когда.</strong> Функция выключена по умолчанию. Вы включаете её сами — в разделе «Безопасность паролей» или при проверке нового пароля — и можете выключить в любой момент.</p>
+        <p><strong>Что отправляется.</strong> Первые 5 символов SHA-1-хеша проверяемого пароля на адрес <code>api.pwnedpasswords.com</code>, а также IP-адрес устройства и стандартные технические заголовки запроса. Сервер возвращает список окончаний хешей с тем же началом, а совпадение ищется локально на устройстве.</p>
+        <p><strong>Что не отправляется.</strong> Сам пароль, его полный хеш, логин, название сервиса и любые другие данные записей.</p>
+        <p><strong>Кому.</strong> Сервис Have I Been Pwned (компания Superlative Enterprises, Австралия). Его API работает на инфраструктуре Cloudflare, то есть данные обрабатываются за пределами Российской Федерации. Политика сервиса: <a href="https://haveibeenpwned.com/privacy" rel="noopener">haveibeenpwned.com/privacy</a>.</p>
+        <p><strong>Хранение.</strong> Приложение не сохраняет полные хеши и результаты проверок; ответы сервиса держатся в памяти только до блокировки хранилища.</p>
+
+        <h3>3.2. Отчёты о сбоях — только в версии из магазина приложений</h3>
+        <p><strong>Когда.</strong> При аварийном закрытии (сбой) или «зависании» Приложения, а также при начале и окончании сеанса работы — для статистики стабильности.</p>
+        <p><strong>Что отправляется.</strong> Стек-трасса и текст ошибки, при зависании — состояние потоков; случайный идентификатор устройства, который создаёт сам SDK (он не связан с вами, номером телефона или аккаунтом); случайный идентификатор сеанса; модель и производитель устройства; версия Android; версия Приложения; тип сети (Wi‑Fi, мобильная и т. п.); наличие root-прав; состояние «на экране / в фоне»; IP-адрес при передаче.</p>
+        <p><strong>Что не отправляется.</strong> Содержимое хранилища: пароли, PIN-код, история паролей, логины, заметки, названия сервисов, биометрия. Приложение не передаёт сервису никаких данных о вас и не задаёт идентификатор пользователя. Текст ошибки может содержать технические сведения, например имя файла, с которым работало Приложение в момент сбоя.</p>
+        <p><strong>Кому.</strong> Сервис Tracer, ООО «ВК» (Россия). Политика сервиса: <a href="https://apptracer.ru/privacy/" rel="noopener">apptracer.ru/privacy</a>.</p>
+        <p><strong>Хранение.</strong> Tracer хранит события 90 дней, после чего удаляет их.</p>
+        <p><strong>Как отключить.</strong> Отдельного переключателя в настройках Приложения нет.</p>
+
+        <h3>3.3. Данные, которые вы передаёте сами</h3>
+        <ul>
+          <li><strong>Автозаполнение.</strong> Если вы включили Приложение как службу автозаполнения Android, система передаёт ему структуру полей текущего экрана, а также имя пакета и подпись приложения или адрес сайта — только чтобы найти подходящие записи. Пароль попадает в другое приложение лишь когда вы выбрали запись и подтвердили выбор. Содержимое полей не покидает устройство.</li>
+          <li><strong>Быстрое сохранение (плавающая кнопка).</strong> Форма появляется поверх других приложений, только если вы включили эту функцию и разрешили «Поверх других окон» в настройках Android. Значения вносятся вручную; кнопки «Вставить логин» и «Вставить пароль» берут текущее содержимое буфера обмена только при нажатии. Следить за буфером обмена в фоне Приложение не работает: прочитывает его только по вашему нажатию и при очистке собственной копии.</li>
+          <li><strong>Копирование.</strong> Пароль или логин попадает в буфер обмена только по вашему нажатию.</li>
+          <li><strong>Переход по ссылке.</strong> При открытии сайта из записи его адрес передаётся вашему браузеру. Само Приложение сайты не загружает и не проверяет пароли на них.</li>
+          <li><strong>Резервные копии и импорт.</strong> Файл создаётся или читается только там, где вы выберете в системном окне. Рекомендуемый формат <code>.wmp</code> зашифрован отдельным паролем или ключом восстановления. Экспорт в открытом виде (TXT/CSV) выполняется только после ввода PIN-кода и предупреждения. Дальнейшая судьба файла — в выбранной папке или облачном сервисе — зависит от вас.</li>
+          <li><strong>Печать ключа восстановления.</strong> Запускается только по вашей команде. Ключ получает системная служба печати, которую вы выберете: принтер, приложение производителя или облачный сервис печати.</li>
+          <li><strong>Уведомления.</strong> Напоминание об истечении пароля показывает название сервиса и логин; на заблокированном экране виден только общий заголовок, а эти данные появляются после разблокировки. Напоминания о резервных копиях не содержат названий записей.</li>
+          <li><strong>Поддержка проекта.</strong> Кнопка открывает в браузере страницу платёжного сервиса CloudTips (ООО «КЛАУДПЭЙМЕНТС»). Приложение не передаёт туда никаких данных; платёж проходит на условиях сервиса — <a href="https://static.cloudpayments.ru/docs/cloudtips_privacy_policy.pdf" rel="noopener">политика конфиденциальности CloudTips</a>.</li>
+          <li><strong>Магазин приложений.</strong> Google Play или другой магазин, через который установлено Приложение, обрабатывает данные об установке и обновлениях по своим правилам.</li>
+        </ul>
+      </section>
+
+      <section id="ru-permissions">
+        <h2>4. Разрешения Android</h2>
+        <div class="tbl">
+          <table>
+            <thead>
+              <tr><th>Разрешение</th><th>Зачем нужно</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Интернет</td><td>Проверка паролей по базе утечек и отправка отчётов о сбоях.</td></tr>
+              <tr><td>Состояние сети</td><td>Определение типа подключения для отчёта о сбое.</td></tr>
+              <tr><td>Биометрия</td><td>Разблокировка хранилища по отпечатку или лицу.</td></tr>
+              <tr><td>Поверх других окон</td><td>Плавающая кнопка быстрого сохранения. Включается только вами в настройках Android.</td></tr>
+              <tr><td>Служба переднего плана</td><td>Работа плавающей кнопки, пока она включена. При этом показывается постоянное уведомление низкого приоритета.</td></tr>
+              <tr><td>Уведомления</td><td>Напоминания об истечении паролей и о резервных копиях.</td></tr>
+              <tr><td>Точные будильники, запуск после загрузки</td><td>Восстановление расписания напоминаний после перезагрузки или смены времени.</td></tr>
+              <tr><td>Служба автозаполнения</td><td>Ввод паролей в другие приложения. Включается только вами в настройках Android.</td></tr>
+              <tr><td>Скрытие накладывающихся окон</td><td>Защита экранов входа и разблокировки от чужих окон поверх них.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Доступ к камере, микрофону, геолокации, контактам и SMS Приложение не запрашивает. Доступ к файлам — только к тем, которые вы сами выбираете в системном окне.</p>
+      </section>
+
+      <section id="ru-not">
+        <h2>5. Чего Приложение не делает</h2>
+        <ul>
+          <li>не создаёт аккаунты и не требует регистрации;</li>
+          <li>не имеет серверов и не синхронизирует записи в облако;</li>
+          <li>не показывает рекламу, не использует трекеры, аналитику поведения и рекламные идентификаторы;</li>
+          <li>не собирает геолокацию, контакты и список установленных приложений;</li>
+          <li>не продаёт данные и не передаёт третьим лицам содержимое хранилища.</li>
+        </ul>
+      </section>
+
+      <section id="ru-delete">
+        <h2>6. Хранение и удаление</h2>
+        <ul>
+          <li><strong>Данные на устройстве.</strong> Запись можно удалить: она попадает в корзину и удаляется окончательно через 30 дней либо сразу, если выбрать «Удалить навсегда». Очистка данных Приложения или его удаление в настройках Android стирает всё.</li>
+          <li><strong>Файлы резервных копий,</strong> которые вы создали, остаются там, куда вы их сохранили, и контролируются только вами.</li>
+          <li><strong>Отчёты о сбоях</strong> хранятся в Tracer 90 дней.</li>
+          <li><strong>Результаты проверок по базе утечек</strong> Приложением не хранятся.</li>
+        </ul>
+      </section>
+
+      <section id="ru-security">
+        <h2>7. Как защищены данные</h2>
+        <ul>
+          <li>Каждое поле записи шифруется отдельно (AES-256-GCM); ключи хранятся в Android Keystore и на устройствах с аппаратной поддержкой защищены аппаратно.</li>
+          <li>PIN-код не хранится — только результат медленной хеш-функции (PBKDF2); ввод защищён от перебора.</li>
+          <li>Хранилище блокируется через 15 секунд после сворачивания; при блокировке данные в памяти очищаются.</li>
+          <li>Снимки и запись экрана запрещены; на заблокированном экране содержимое уведомлений скрыто.</li>
+          <li>Приложение не записывает пароли и PIN-код в журналы и не создаёт временных файлов с паролями в открытом виде.</li>
+          <li>Ни одна система не защищена абсолютно. Установите блокировку экрана, вовремя обновляйте Android и не храните PIN-код вместе с устройством.</li>
+        </ul>
+      </section>
+
+      <section id="ru-children">
+        <h2>8. Дети</h2>
+        <p>Приложение не предназначено для лиц младше 16 лет. Мы сознательно не собираем данные детей. Если несовершеннолетний использовал Приложение, свяжитесь с нами.</p>
+      </section>
+
+      <section id="ru-rights">
+        <h2>9. Ваши права</h2>
+        <p>Записи хранятся только у вас, поэтому разработчику нечего выдывать, исправлять или удалять по запросу — кроме технических отчётов о сбоях, которые не связаны с вашей личностью. По запросу на <a href="mailto:alexfromakb@gmail.com">alexfromakb@gmail.com</a> мы подтвердим, какие технические данные обрабатываются, удалим имеющиеся отчёты и ответим на вопросы.</p>
+        <ul>
+          <li><strong>Европейская экономическая зона, Европейский союз, Великобритания, Швейцария (GDPR).</strong> Вы вправе запросить доступ к данным, их исправление, удаление, ограничение обработки, возразить против обработки и подать жалобу в надзорный орган. Проверка по базе утечек выполняется на основании вашего согласия, отчёты о сбоях — на основании нашего законного интереса исправлять сбои.</li>
+          <li><strong>Калифорния (CCPA/CPRA).</strong> Мы не продаём данные и не передаём их за вознаграждение. Технические сведения в отчётах о сбоях и 5 символов хеша при включённой вами проверке — единственные данные, которые уходят третьим лицам.</li>
+          <li><strong>Россия (Федеральный закон № 152-ФЗ «О персональных данных»).</strong> Вы вправе получать сведения об обработке, требовать уточнения, блокирования или уничтожения данных и обжаловать действия оператора в Роскомнадзоре.</li>
+        </ul>
+      </section>
+
+      <section id="ru-changes">
+        <h2>10. Изменения Политики</h2>
+        <p>Новая редакция публикуется на этой странице с новой датой вступления в силу. О существенных изменениях мы сообщим в описании обновления в магазине приложений.</p>
+      </section>
+
+      <section id="ru-contacts">
+        <h2>11. Контакты</h2>
+        <p>Разработчик: Aleksandr Pokhilko<br>
+        Эл. почта: <a href="mailto:alexfromakb@gmail.com">alexfromakb@gmail.com</a></p>
+      </section>
+
+      <hr class="divider">
+    </article>
+
+    <article id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Where’s My Password? (WhereMyPass) for Android · Effective date: December 25, 2026</p>
+
+      <div class="summary" role="note">
+        <p>At a glance</p>
+        <ul>
+          <li>Where’s My Password? is a password manager. Your entries, PIN and settings are stored only on your device, encrypted. The app has no servers, no accounts and no cloud sync.</li>
+          <li>The developer never gets access to your passwords, logins or notes.</li>
+          <li>Only two kinds of technical data leave the device without your direct action: the first 5 characters of a password hash — and only if you have turned on breach checking yourself — and crash and hang reports.</li>
+          <li>No ads, trackers or behavioural analytics. We do not sell your data or share the contents of your vault with anyone.</li>
+        </ul>
+      </div>
+
+      <section id="en-general">
+        <h2>1. General</h2>
+        <p>This Policy describes what data the Android app Where’s My Password? (shown as «Где мой пароль?» in the Russian interface, package name <code>ru.alexpokhilko.wheremypass</code>; the “App”) processes and how.</p>
+        <p>The developer and publisher of the App is Aleksandr Pokhilko (“we”, “us”). Privacy questions and data requests: <a href="mailto:alexfromakb@gmail.com">alexfromakb@gmail.com</a>.</p>
+      </section>
+
+      <section id="en-local">
+        <h2>2. Data stored on your device</h2>
+        <p>All of the following lives in the App’s private storage, is encrypted with AES-256-GCM and is accessible only after unlocking with your PIN or biometrics:</p>
+        <ul>
+          <li><strong>Entries:</strong> service name, username, password, website addresses, category, tags, notes, favourite flag, creation and modification dates, password expiry date.</li>
+          <li><strong>Password history</strong> (up to 20 previous values per entry) and the password rotation rules you set.</li>
+          <li><strong>Links between entries and apps or websites</strong> for autofill (an app package name or a website domain).</li>
+          <li><strong>Deleted entries</strong> — in the trash for up to 30 days.</li>
+          <li><strong>Settings:</strong> theme, password generator options, reminder intervals, enabled checks.</li>
+          <li><strong>Cryptographic material:</strong> a PIN verifier (the PIN itself is not stored) and keys in the Android Keystore. Biometric data (fingerprints, face) is handled by the operating system only — the App never receives or stores it.</li>
+        </ul>
+        <p>This data stays on your device:</p>
+        <ul>
+          <li>Android cloud backup and device-to-device transfer are disabled for the App’s data;</li>
+          <li>uninstalling the App deletes all of it;</li>
+          <li>access is restricted: the vault locks 15 seconds after you leave the App, PIN entry is protected against brute force, screenshots and screen recording are blocked;</li>
+          <li>a copied password is removed from the clipboard after 30 seconds unless it has already been replaced (on Android 13 and newer it is also marked as sensitive, so the system does not show it in the clipboard preview).</li>
+        </ul>
+      </section>
+
+      <section id="en-network">
+        <h2>3. Data that leaves the device</h2>
+        <p>The App has no servers of its own. The network is used only in the cases listed below.</p>
+
+        <h3>3.1. Password breach check — only with your consent</h3>
+        <p><strong>When.</strong> The feature is off by default. You turn it on yourself — in the “Password security” section or when checking a new password — and can turn it off at any time.</p>
+        <p><strong>What is sent.</strong> The first 5 characters of the checked password’s SHA-1 hash to <code>api.pwnedpasswords.com</code>, along with the device’s IP address and standard technical request headers. The server returns the list of hash suffixes that share the same prefix, and the match is looked up locally on the device.</p>
+        <p><strong>What is not sent.</strong> The password itself, its full hash, the username, the service name and any other entry data.</p>
+        <p><strong>Who receives it.</strong> The Have I Been Pwned service (Superlative Enterprises, Australia). Its API runs on Cloudflare infrastructure, so the data is processed outside the Russian Federation. Privacy policy: <a href="https://haveibeenpwned.com/privacy" rel="noopener">haveibeenpwned.com/privacy</a>.</p>
+        <p><strong>Retention.</strong> The App does not store full hashes or check results; server responses are kept in memory only until the vault locks.</p>
+
+        <h3>3.2. Crash reports — only in the version installed from an app store</h3>
+        <p><strong>When.</strong> If the App closes unexpectedly (a crash) or stops responding, and at the start and end of a session — for stability statistics.</p>
+        <p><strong>What is sent.</strong> Stack trace and error message, and thread states when the App stops responding; a random device identifier generated by the SDK itself (not linked to you, your phone number or any account); a random session identifier; device model and manufacturer; Android version; App version; network type (Wi‑Fi, mobile, etc.); whether the device is rooted; foreground or background state; the IP address during transmission.</p>
+        <p><strong>What is not sent.</strong> The contents of your vault: passwords, PIN, password history, logins, notes, service names, biometrics. The App passes no data about you to the service and sets no user identifier. The error message may contain technical details, such as the name of a file the App was working with at the time of the crash.</p>
+        <p><strong>Who receives it.</strong> The Tracer service of VK LLC (Russia). Privacy policy: <a href="https://apptracer.ru/privacy/" rel="noopener">apptracer.ru/privacy</a>.</p>
+        <p><strong>Retention.</strong> Tracer keeps events for 90 days and then deletes them.</p>
+        <p><strong>How to turn it off.</strong> There is no separate switch in the App’s settings.</p>
+
+        <h3>3.3. Data you share yourself</h3>
+        <ul>
+          <li><strong>Autofill.</strong> If you enable the App as an Android autofill service, the system passes it the structure of the fields on the current screen, plus the package name and signature of the app or the website address — only to find matching entries. A password reaches another app only when you pick an entry and confirm your choice. The field contents never leave the device.</li>
+          <li><strong>Quick save (floating button).</strong> The form appears over other apps only if you have turned the feature on and allowed “Display over other apps” in Android settings. Values are typed in manually; the “Capture login” and “Capture password” buttons take the current clipboard content only when tapped. The App does not watch the clipboard in the background: it reads it only when you tap or when clearing its own copy.</li>
+          <li><strong>Copying.</strong> A password or login goes to the clipboard only when you tap.</li>
+          <li><strong>Opening links.</strong> When you open a website from an entry, its address is passed to your browser. The App itself does not load websites and does not test passwords on them.</li>
+          <li><strong>Backups and import.</strong> A file is created or read only in the location you pick in the system dialog. The recommended <code>.wmp</code> format is encrypted with a separate passphrase or a recovery key. Plain-text export (TXT/CSV) runs only after you enter your PIN and see a warning. What happens to the file next — in a folder or a cloud service you chose — is up to you.</li>
+          <li><strong>Printing the recovery key.</strong> Starts only on your command. The key goes to the system print service you select: a printer, a vendor app or a cloud print service.</li>
+          <li><strong>Notifications.</strong> A password-expiry reminder shows the service name and username; on a locked screen only a generic title is visible, and these details appear after unlocking. Backup reminders contain no entry names.</li>
+          <li><strong>Supporting the project.</strong> The button opens the payment page of CloudTips (KLOUDPEYMENTS LLC) in your browser. The App passes no data to it; the payment is processed under the service’s own terms — <a href="https://static.cloudpayments.ru/docs/cloudtips_privacy_policy.pdf" rel="noopener">CloudTips privacy policy</a>.</li>
+          <li><strong>App store.</strong> Google Play or another store you installed the App from processes installation and update data under its own rules.</li>
+        </ul>
+      </section>
+
+      <section id="en-permissions">
+        <h2>4. Android permissions</h2>
+        <div class="tbl">
+          <table>
+            <thead>
+              <tr><th>Permission</th><th>Why the App needs it</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Internet</td><td>Password breach check and sending crash reports.</td></tr>
+              <tr><td>Network state</td><td>Detecting the connection type for the crash report.</td></tr>
+              <tr><td>Biometrics</td><td>Unlocking the vault with your fingerprint or face.</td></tr>
+              <tr><td>Display over other apps</td><td>Floating quick-save button. Enabled only by you in Android settings.</td></tr>
+              <tr><td>Foreground service</td><td>Keeps the floating button running while it is enabled. A persistent low-priority notification is shown.</td></tr>
+              <tr><td>Notifications</td><td>Password expiry and backup reminders.</td></tr>
+              <tr><td>Exact alarms, run at startup</td><td>Restoring the reminder schedule after a reboot or a time change.</td></tr>
+              <tr><td>Autofill service</td><td>Filling passwords into other apps. Enabled only by you in Android settings.</td></tr>
+              <tr><td>Hide overlay windows</td><td>Protects the sign-in and unlock screens from other apps’ windows drawn on top.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The App does not request access to the camera, microphone, location, contacts or SMS. File access is limited to the files you pick yourself in the system dialog.</p>
+      </section>
+
+      <section id="en-not">
+        <h2>5. What the App does not do</h2>
+        <ul>
+          <li>it creates no accounts and requires no sign-up;</li>
+          <li>it has no servers and does not sync entries to the cloud;</li>
+          <li>it shows no ads and uses no trackers, behavioural analytics or advertising identifiers;</li>
+          <li>it does not collect location, contacts or the list of installed apps;</li>
+          <li>we do not sell data or share the contents of your vault with third parties.</li>
+        </ul>
+      </section>
+
+      <section id="en-delete">
+        <h2>6. Retention and deletion</h2>
+        <ul>
+          <li><strong>Data on the device.</strong> You can delete an entry: it goes to the trash and is removed permanently after 30 days, or right away if you choose the permanent delete option. Clearing the App’s data or uninstalling it in Android settings erases everything.</li>
+          <li><strong>Backup files</strong> you created stay where you saved them and are controlled only by you.</li>
+          <li><strong>Crash reports</strong> are kept by Tracer for 90 days.</li>
+          <li><strong>Breach-check results</strong> are not stored by the App.</li>
+        </ul>
+      </section>
+
+      <section id="en-security">
+        <h2>7. How data is protected</h2>
+        <ul>
+          <li>Each entry field is encrypted separately (AES-256-GCM); keys live in the Android Keystore and are hardware-protected on devices that support it.</li>
+          <li>The PIN is not stored — only the result of a slow hash function (PBKDF2) — and PIN entry is protected against brute force.</li>
+          <li>The vault locks 15 seconds after you leave the App; locking clears the data held in memory.</li>
+          <li>Screenshots and screen recording are blocked; notification content is hidden on the lock screen.</li>
+          <li>The App never writes passwords or the PIN to logs and creates no temporary files with plain-text passwords.</li>
+          <li>No system is perfectly secure. Set a screen lock, keep Android up to date and do not store your PIN with the device.</li>
+        </ul>
+      </section>
+
+      <section id="en-children">
+        <h2>8. Children</h2>
+        <p>The App is not intended for persons under 16. We do not knowingly collect children’s data. If a minor has been using the App, please contact us.</p>
+      </section>
+
+      <section id="en-rights">
+        <h2>9. Your rights</h2>
+        <p>Your entries are stored only with you, so there is nothing for the developer to disclose, correct or delete on request — apart from technical crash reports, which are not linked to your identity. If you write to us by email, we will confirm what technical data is processed, delete any existing reports and answer your questions.</p>
+        <ul>
+          <li><strong>EEA, EU, UK, Switzerland (GDPR).</strong> You may request access to your data, its rectification, erasure and restriction, object to processing and lodge a complaint with a supervisory authority. Breach checking relies on your consent; crash reporting relies on our legitimate interest in fixing crashes.</li>
+          <li><strong>California (CCPA/CPRA).</strong> We do not sell data and do not share it for monetary consideration. Technical details in crash reports and 5 hash characters when you have enabled breach checking are the only data that goes to third parties.</li>
+          <li><strong>Russia (Federal Law No. 152-FZ “On Personal Data”).</strong> You may request information about the processing, demand that your data be updated, blocked or destroyed, and appeal the operator’s actions to Roskomnadzor.</li>
+        </ul>
+      </section>
+
+      <section id="en-changes">
+        <h2>10. Changes to this Policy</h2>
+        <p>A new version is published on this page with a new effective date. We announce material changes in the app’s update notes in the app store.</p>
+      </section>
+
+      <section id="en-contacts">
+        <h2>11. Contact</h2>
+        <p>Developer: Aleksandr Pokhilko<br>
+        Email: <a href="mailto:alexfromakb@gmail.com">alexfromakb@gmail.com</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    WhereMyPass · <a href="https://github.com/Djangist/WhereMyPass" rel="noopener">Page source</a>
+  </footer>
+</body>
+</html>
